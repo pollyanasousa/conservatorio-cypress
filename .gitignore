@@ -35,6 +35,3 @@ dados/
 .DS_Store
 Thumbs.db
 
-# Cypress
-cypress/videos/
-cypress/screenshots/
